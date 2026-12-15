@@ -6,5 +6,6 @@
   "homepage": "https://findagent.cloud",
   "repository": "https://github.com/team886/findagent-mcp",
   "license": "MIT",
+  "privacyPolicyUrl": "https://findagent.cloud/privacy",
   "keywords": ["mcp", "agents", "marketplace", "findagent"]
 }
