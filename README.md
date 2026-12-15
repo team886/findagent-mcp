@@ -52,6 +52,18 @@ Or install it as a plugin:
 
 Once connected, browse + connect vetted agents for coding, data analysis, customer support, design, DevOps, and more — each an MCP-native "doer" that executes tasks, not just a prompt recipe.
 
+## What the hosted server's tools can do
+
+The hosted server at `https://mcp.findagent.cloud/mcp` requires sign-in (OAuth) before any tool works. About a third of its tools only read: browsing and searching the catalogue, reading an agent, a department or a knowledge base, listing your own items. The others change data, and every one of them acts only on the signed-in account's own items. In plain words, these are the tools that send, publish, delete, pay or change access:
+
+- **Publish and unpublish.** `findagent_submit_for_review` sends your own agent or new version to FindAgent's review queue; nothing goes live without review. `findagent_set_agent_state` takes your own live agent down from the store (`withdraw`) or puts a withdrawn one back up (`restore`). `findagent_withdraw_version` pulls back a version that is still waiting for review. `findagent_rollback_version` returns your agent to an earlier approved version.
+- **Delete.** `findagent_delete_draft` deletes one of your own unpublished drafts. `findagent_delete_kb` permanently deletes a whole knowledge base you own, with its documents and attachments, and cannot be undone; `findagent_delete_kb_document` removes one document. `findagent_archive_department` archives a personal department you own: it stops serving at once, nothing is hard-deleted, and you can put it back.
+- **Pay.** No tool moves money. `findagent_buy_agent` only returns a checkout link; the purchase is completed by you in a browser, and card details are never entered through the server. `findagent_edit_price` changes the price of your own agent. While paid checkout is not live, `findagent_buy_agent` answers that checkout is not live.
+- **Change access.** `findagent_invite_member`, `findagent_remove_member`, `findagent_change_member_role` and `findagent_transfer_org_ownership` manage members of an organization you belong to, and only owners and admins may use them (the last owner cannot be removed or demoted). `findagent_revoke_invite` cancels a pending invitation, and `findagent_resend_invite` issues a new invitation link and kills the previous one. `findagent_revoke_service_key` revokes one of your own service keys. `findagent_connect_github` and `findagent_disconnect_github` link or unlink the GitHub account used to import your repositories; the authorisation itself happens in the browser.
+- **Send.** The server posts nothing on your behalf to other services. `findagent_invite_member` returns a single-use, expiring invitation link for the organization (owners and admins only); the invitee must sign in to FindAgent with that email to accept. `findagent_submit_for_review` sends a draft to FindAgent's own human review.
+
+Tools that only read carry a read-only annotation, so a client can tell them apart from the tools above and ask you before it runs one of those.
+
 ## Run locally (public catalog)
 
 Prefer a local MCP server? This repo ships a small **stdio** server that browses FindAgent's **public** catalog (read-only, no auth) — handy for quick discovery or a Docker deployment.
