@@ -44,6 +44,12 @@ https://mcp.findagent.cloud/mcp
 
 Per-client step-by-step guides: **https://findagent.cloud/docs/connect** (Claude · ChatGPT · Cursor · Gemini · VS Code · mobile).
 
+Or install it as a plugin:
+
+- Claude Code: `/plugin install findagent --marketplace team886/findagent-mcp`
+- Gemini CLI: `gemini extensions install https://github.com/team886/findagent-mcp`
+- Cursor and other Agent Plugins hosts: add this repository; `plugin.json` and `mcp.json` sit at its root.
+
 Once connected, browse + connect vetted agents for coding, data analysis, customer support, design, DevOps, and more — each an MCP-native "doer" that executes tasks, not just a prompt recipe.
 
 ## Run locally (public catalog)

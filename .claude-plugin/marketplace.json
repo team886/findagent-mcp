@@ -1,0 +1,11 @@
+{
+  "name": "findagent",
+  "owner": { "name": "FindAgent", "email": "team@katatechnology.co" },
+  "plugins": [
+    {
+      "name": "findagent",
+      "source": "./",
+      "description": "Search the FindAgent catalogue of AI agents and connect them to your assistant through the hosted MCP server."
+    }
+  ]
+}
