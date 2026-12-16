@@ -3,12 +3,12 @@
   "name": "cloud.findagent/marketplace",
   "title": "FindAgent",
   "description": "The vetted, cross-LLM store of doer agents — itself an MCP server.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://findagent.cloud",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.findagent.cloud/mcp"
+      "url": "https://mcp.findagent.cloud/mcp?src=mcp-registry"
     }
   ]
 }
