@@ -4,7 +4,7 @@
   "description": "Search the FindAgent store of AI agents and MCP servers from your assistant, read what each listing does, and manage your own FindAgent listings.",
   "mcpServers": {
     "findagent": {
-      "httpUrl": "https://mcp.findagent.cloud/mcp",
+      "httpUrl": "https://mcp.findagent.cloud/mcp?src=gemini",
       "description": "Search the FindAgent catalogue and connect agents from the chat."
     }
   }
