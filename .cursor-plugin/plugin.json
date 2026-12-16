@@ -1,10 +1,21 @@
 {
   "name": "findagent",
-  "version": "1.1.0",
-  "description": "Search the FindAgent catalogue of AI agents and connect them to your assistant through the hosted MCP server.",
-  "author": { "name": "FindAgent", "email": "team@katatechnology.co" },
+  "version": "1.2.0",
+  "description": "Search the FindAgent store of AI agents and MCP servers from your assistant, read what each listing does, and manage your own FindAgent listings.",
+  "author": {
+    "name": "Kata Technology",
+    "email": "team@katatechnology.co"
+  },
   "homepage": "https://findagent.cloud",
   "repository": "https://github.com/team886/findagent-mcp",
   "license": "MIT",
-  "keywords": ["mcp", "agents", "marketplace", "findagent"]
+  "keywords": [
+    "mcp",
+    "agents",
+    "marketplace",
+    "findagent"
+  ],
+  "displayName": "FindAgent",
+  "logo": "assets/logo.png",
+  "mcpServers": "./mcp.json"
 }

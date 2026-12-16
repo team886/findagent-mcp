@@ -1,7 +1,7 @@
 {
   "name": "findagent",
-  "version": "1.1.0",
-  "description": "FindAgent, a store of AI agents that work across Claude, ChatGPT, Gemini and other assistants, as a remote MCP server.",
+  "version": "1.2.0",
+  "description": "Search the FindAgent store of AI agents and MCP servers from your assistant, read what each listing does, and manage your own FindAgent listings.",
   "mcpServers": {
     "findagent": {
       "httpUrl": "https://mcp.findagent.cloud/mcp",
