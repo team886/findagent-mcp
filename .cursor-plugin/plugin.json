@@ -17,5 +17,5 @@
   ],
   "displayName": "FindAgent",
   "logo": "assets/logo.png",
-  "mcpServers": "./mcp.json"
+  "mcpServers": "./.cursor-plugin/mcp.json"
 }
