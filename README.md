@@ -75,7 +75,7 @@ docker build -t findagent-mcp .
 docker run --rm -i findagent-mcp
 ```
 
-**Node (18+):**
+**Node (22+):**
 
 ```
 npm install && node server.js
